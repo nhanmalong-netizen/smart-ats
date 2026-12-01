@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Java Backend Fresher (Spring Boot / MySQL)",
+    "required_skills": ["java", "spring_boot", "hibernate", "mysql", "rest_api"],
+    "preferred_skills": ["redis", "kafka", "docker", "junit", "maven"],
+    "requirements_text": "Thành thạo lập trình hướng đối tượng OOP và Java Core (Java 11, Java 17)\nCó kinh nghiệm phát triển ứng dụng web RESTful API với Spring Boot và Spring MVC\nSử dụng thành thạo Spring Data JPA / Hibernate để thao tác với cơ sở dữ liệu quan hệ MySQL\nHiểu biết về tối ưu hóa truy vấn SQL, thiết kế chỉ mục (Index) và cấu trúc bảng\nCộng điểm: Hiểu biết về Redis Cache, message broker Apache Kafka, đóng gói Docker container",
+    "status": "ACTIVE"
+  },
+  {
+    "id": 2,
+    "title": "Node.js & Python Backend Intern (RESTful API / MongoDB / PostgreSQL)",
+    "required_skills": ["nodejs", "python", "rest_api", "mongodb", "postgresql"],
+    "preferred_skills": ["typescript", "fastapi", "docker", "jwt", "redis"],
+    "requirements_text": "Có kiến thức tốt về JavaScript/TypeScript trên môi trường Node.js hoặc Python 3.10+\nHiểu biết về kiến trúc RESTful API, các phương thức HTTP và xử lý dữ liệu JSON\nCó kinh nghiệm làm việc với cơ sở dữ liệu MongoDB hoặc PostgreSQL/MySQL\nSử dụng thành thạo Git để quản lý phiên bản mã nguồn\nCộng điểm: Biết TypeScript, framework FastAPI/NestJS, cơ bản về Docker container và caching Redis",
+    "status": "ACTIVE"
+  },
+  {
+    "id": 3,
+    "title": "Golang Backend Developer Fresher (Gin / gRPC / Microservices)",
+    "required_skills": ["golang", "gin", "postgresql", "rest_api", "docker"],
+    "preferred_skills": ["grpc", "redis", "kafka", "kubernetes", "linux"],
+    "requirements_text": "Nắm vững cú pháp ngôn ngữ Go (Golang) và lập trình đồng thời Concurrency (Goroutines, Channels)\nCó kinh nghiệm xây dựng RESTful API hiệu năng cao với Gin framework hoặc Fiber\nThành thạo thao tác với cơ sở dữ liệu PostgreSQL hoặc MySQL, viết truy vấn SQL tối ưu\nBiết sử dụng Docker để đóng gói và triển khai ứng dụng Backend\nCộng điểm: Hiểu biết về gRPC/Protobuf, Redis caching, message queue Kafka, môi trường Linux",
+    "status": "ACTIVE"
+  },
+  {
+    "id": 4,
+    "title": ".NET Core Backend Developer Fresher (ASP.NET Core / SQL Server)",
+    "required_skills": ["csharp", "dotnet_core", "aspnet_core", "sql_server", "rest_api"],
+    "preferred_skills": ["entity_framework", "redis", "docker", "clean_architecture", "xunit"],
+    "requirements_text": "Thành thạo ngôn ngữ C# và nền tảng .NET 7 / .NET 8\nCó kinh nghiệm xây dựng ứng dụng Web API với ASP.NET Core\nSử dụng thành thạo Entity Framework Core hoặc Dapper để tương tác với Microsoft SQL Server\nNắm vững nguyên lý Dependency Injection, Repository Pattern và kiến trúc Clean Architecture\nCộng điểm: Biết viết Unit Test với xUnit/Moq, triển khai Redis caching và đóng gói Docker",
+    "status": "ACTIVE"
+  },
+  {
+    "id": 5,
+    "title": "PHP / Laravel Backend Intern (E-Commerce / REST API)",
+    "required_skills": ["php", "laravel", "mysql", "rest_api", "git"],
+    "preferred_skills": ["redis", "docker", "composer", "postman", "javascript"],
+    "requirements_text": "Nắm chắc kiến thức lập trình PHP 8.x hướng đối tượng (OOP) và mô hình MVC\nCó kinh nghiệm thực hành với framework Laravel (Laravel 9 hoặc 10)\nThành thạo sử dụng Eloquent ORM và quản trị cơ sở dữ liệu quan hệ MySQL\nBiết thiết kế và kiểm thử các endpoint RESTful API với Postman\nCộng điểm: Có hiểu biết về Redis queue, tích hợp cổng thanh toán trực tuyến và Docker cơ bản",
+    "status": "ACTIVE"
+  }
+]

@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "Skill Taxonomy & Alias Dictionary for IT Intern/Fresher CV Screening",
+    "total_skills": 75
+  },
+  "categories": {
+    "programming_languages": [
+      {
+        "id": "java",
+        "name": "Java",
+        "aliases": ["java", "core java", "java core", "java 8", "java 11", "java 17", "java 21"],
+        "related": ["kotlin"]
+      },
+      {
+        "id": "python",
+        "name": "Python",
+        "aliases": ["python", "python 3", "python3"],
+        "related": []
+      },
+      {
+        "id": "javascript",
+        "name": "JavaScript",
+        "aliases": ["javascript", "js", "ecmascript", "es6", "java scription", "javascription"],
+        "related": ["typescript"]
+      },
+      {
+        "id": "typescript",
+        "name": "TypeScript",
+        "aliases": ["typescript", "ts"],
+        "related": ["javascript"]
+      },
+      {
+        "id": "csharp",
+        "name": "C#",
+        "aliases": ["c#", "c sharp", "csharp", ".net c#"],
+        "related": [".net"]
+      },
+      {
+        "id": "cpp",
+        "name": "C++",
+        "aliases": ["c++", "cpp"],
+        "related": ["c"]
+      },
+      {
+        "id": "c",
+        "name": "C",
+        "aliases": ["c language", "lập trình c"],
+        "related": ["cpp"]
+      },
+      {
+        "id": "go",
+        "name": "Go",
+        "aliases": ["golang", "go language"],
+        "related": []
+      },
+      {
+        "id": "php",
+        "name": "PHP",
+        "aliases": ["php", "php 7", "php 8"],
+        "related": []
+      },
+      {
+        "id": "sql",
+        "name": "SQL",
+        "aliases": ["sql", "structured query language"],
+        "related": ["mysql", "postgresql", "sql_server", "oracle"]
+      },
+      {
+        "id": "html_css",
+        "name": "HTML/CSS",
+        "aliases": ["html", "html5", "css", "css3", "html/css", "html & css"],
+        "related": []
+      }
+    ],
+    "backend_frameworks": [
+      {
+        "id": "spring_boot",
+        "name": "Spring Boot",
+        "aliases": ["spring boot", "springboot", "spring-boot", "spring framework", "spring mvc", "spring data", "spring security"],
+        "related": ["java"]
+      },
+      {
+        "id": "express_js",
+        "name": "Express.js",
+        "aliases": ["express", "expressjs", "express.js"],
+        "related": ["node_js"]
+      },
+      {
+        "id": "nest_js",
+        "name": "NestJS",
+        "aliases": ["nestjs", "nest.js", "nest js"],
+        "related": ["typescript", "node_js"]
+      },
+      {
+        "id": "django",
+        "name": "Django",
+        "aliases": ["django", "django rest framework", "drf"],
+        "related": ["python"]
+      },
+      {
+        "id": "fastapi",
+        "name": "FastAPI",
+        "aliases": ["fastapi", "fast api", "fast-api"],
+        "related": ["python"]
+      },
+      {
+        "id": "flask",
+        "name": "Flask",
+        "aliases": ["flask"],
+        "related": ["python"]
+      },
+      {
+        "id": "asp_net",
+        "name": "ASP.NET",
+        "aliases": ["asp.net", "asp.net core", ".net core", "dotnet core", ".net", "dotnet"],
+        "related": ["csharp"]
+      },
+      {
+        "id": "laravel",
+        "name": "Laravel",
+        "aliases": ["laravel", "laraver"],
+        "related": ["php"]
+      }
+    ],
+    "frontend_frameworks": [
+      {
+        "id": "react",
+        "name": "React",
+        "aliases": ["react", "reactjs", "react.js", "react js"],
+        "related": ["vue", "angular", "next_js"]
+      },
+      {
+        "id": "vue",
+        "name": "Vue.js",
+        "aliases": ["vue", "vuejs", "vue.js", "vue 2", "vue 3"],
+        "related": ["react", "angular"]
+      },
+      {
+        "id": "angular",
+        "name": "Angular",
+        "aliases": ["angular", "angularjs", "angular 2+"],
+        "related": ["react", "vue"]
+      },
+      {
+        "id": "next_js",
+        "name": "Next.js",
+        "aliases": ["nextjs", "next.js", "next js"],
+        "related": ["react"]
+      },
+      {
+        "id": "tailwind_css",
+        "name": "Tailwind CSS",
+        "aliases": ["tailwind", "tailwindcss", "tailwind css"],
+        "related": ["bootstrap"]
+      },
+      {
+        "id": "bootstrap",
+        "name": "Bootstrap",
+        "aliases": ["bootstrap", "bootstrap 4", "bootstrap 5"],
+        "related": ["tailwind_css"]
+      }
+    ],
+    "databases": [
+      {
+        "id": "mysql",
+        "name": "MySQL",
+        "aliases": ["mysql", "my-sql"],
+        "related": ["postgresql", "mariadb", "sql_server"]
+      },
+      {
+        "id": "postgresql",
+        "name": "PostgreSQL",
+        "aliases": ["postgres", "postgresql", "postgre-sql", "postgre"],
+        "related": ["mysql", "mariadb", "sql_server"]
+      },
+      {
+        "id": "sql_server",
+        "name": "SQL Server",
+        "aliases": ["sql server", "ms sql", "mssql", "microsoft sql server"],
+        "related": ["mysql", "postgresql"]
+      },
+      {
+        "id": "mongodb",
+        "name": "MongoDB",
+        "aliases": ["mongodb", "mongo db", "mongo"],
+        "related": ["redis"]
+      },
+      {
+        "id": "redis",
+        "name": "Redis",
+        "aliases": ["redis", "redis cache"],
+        "related": ["mongodb"]
+      },
+      {
+        "id": "oracle_db",
+        "name": "Oracle Database",
+        "aliases": ["oracle", "oracle db", "oracle database"],
+        "related": ["mysql", "postgresql"]
+      }
+    ],
+    "devops_and_tools": [
+      {
+        "id": "git",
+        "name": "Git",
+        "aliases": ["git", "github", "gitlab", "bitbucket", "version control"],
+        "related": []
+      },
+      {
+        "id": "docker",
+        "name": "Docker",
+        "aliases": ["docker", "docker compose", "containerization"],
+        "related": ["kubernetes"]
+      },
+      {
+        "id": "kubernetes",
+        "name": "Kubernetes",
+        "aliases": ["kubernetes", "k8s"],
+        "related": ["docker"]
+      },
+      {
+        "id": "linux",
+        "name": "Linux",
+        "aliases": ["linux", "ubuntu", "centos", "bash", "shell script"],
+        "related": []
+      },
+      {
+        "id": "postman",
+        "name": "Postman",
+        "aliases": ["postman", "swagger", "openapi", "api testing"],
+        "related": []
+      },
+      {
+        "id": "ci_cd",
+        "name": "CI/CD",
+        "aliases": ["ci/cd", "ci cd", "continuous integration", "github actions", "jenkins"],
+        "related": []
+      },
+      {
+        "id": "aws",
+        "name": "AWS",
+        "aliases": ["aws", "amazon web services", "ec2", "s3"],
+        "related": ["gcp", "azure"]
+      }
+    ],
+    "core_concepts": [
+      {
+        "id": "oop",
+        "name": "OOP",
+        "aliases": ["oop", "object oriented programming", "lập trình hướng đối tượng"],
+        "related": []
+      },
+      {
+        "id": "rest_api",
+        "name": "RESTful API",
+        "aliases": ["rest api", "restful api", "restful", "rest"],
+        "related": []
+      },
+      {
+        "id": "data_structures",
+        "name": "Data Structures & Algorithms",
+        "aliases": ["dsa", "cấu trúc dữ liệu và giải thuật", "data structures", "algorithms"],
+        "related": []
+      },
+      {
+        "id": "mvc",
+        "name": "MVC Architecture",
+        "aliases": ["mvc", "model view controller", "mô hình mvc"],
+        "related": []
+      },
+      {
+        "id": "microservices",
+        "name": "Microservices",
+        "aliases": ["microservices", "microservice", "kiến trúc microservices"],
+        "related": []
+      }
+    ]
+  }
+}

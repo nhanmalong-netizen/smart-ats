@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: smart-ats-backend
+    env: python
+    region: singapore
+    plan: free
+    buildCommand: pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt
+    startCommand: uvicorn backend.api:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.12
+      - key: USE_SQLITE
+        value: "1"
