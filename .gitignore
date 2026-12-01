@@ -1,0 +1,49 @@
+# Python
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.class
+*.log
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.tmp/
+node_modules/
+dist/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+
+# Temporary / Scratch / Generator & Test Scripts
+scratch/
+temp/
+*.sqlite3
+*.db
+*.pkl
+smart_ats_ml_meta.json
+create_*.py
+seed_*.py
+test_*.py
+run_experiments*.py
+run_test.py
+share_link_cho_thay.bat
+start_online_tunnel.bat
+
+# Report and progress files
+PHIEU_THEO_DOI_TIEN_DO*
+*.doc
+*.docx
+!data/sample_cvs/*.docx
+schedule_data.json
+*.ps1
+Báo cáo/
+create_schedule_json.py
+cloudflared.exe

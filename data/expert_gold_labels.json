@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "description": "Bộ nhãn chuẩn chuyên gia (Expert Gold Standard) phục vụ kiểm chứng độ chính xác Smart ATS",
+    "pass_threshold_score": 50.0,
+    "scale": "0 = Không phù hợp/Trái ngành/Nhồi từ khóa, 1 = Ít phù hợp, 2 = Tiềm năng, 3 = Rất phù hợp"
+  },
+  "java_backend": {
+    "job_title": "Java Backend Fresher (Spring Boot & Microservices)",
+    "required_skills": ["java", "spring_boot", "mysql", "git"],
+    "preferred_skills": ["docker", "kafka", "redis"],
+    "jd_requirements": [
+      "Thành thạo lập trình hướng đối tượng OOP và Java Core (Java 11, Java 17)",
+      "Có kinh nghiệm phát triển ứng dụng web RESTful API với Spring Boot và Spring MVC",
+      "Sử dụng thành thạo Spring Data JPA / Hibernate để thao tác với cơ sở dữ liệu quan hệ MySQL",
+      "Hiểu biết về tối ưu hóa truy vấn SQL, thiết kế chỉ mục (Index) và cấu trúc bảng",
+      "Cộng điểm: Hiểu biết về Redis Cache, message broker Apache Kafka, đóng gói Docker container"
+    ],
+    "labels": {
+      "CV_01_NguyenVanA_JavaFresher.docx": {"expected_pass": true, "relevance": 3, "note": "Ứng viên Java Spring Boot chuẩn, dự án thực tế rõ ràng"},
+      "CV_07_BuiThiG_JavaSpringIntern.docx": {"expected_pass": true, "relevance": 2, "note": "Thực tập sinh Java Spring Boot, đáp ứng kỹ năng cốt lõi"},
+      "CV_12_PhanVanM_JavaBackendMidLevel.docx": {"expected_pass": true, "relevance": 3, "note": "Java Spring Boot, Redis, Kafka, Docker, MySQL đầy đủ"},
+      "CV_15_DinhThiQ_DatabaseSpecialistFresher.docx": {"expected_pass": true, "relevance": 2, "note": "Chuyên sâu MySQL & có làm Java Spring Boot"},
+      "CV_19_PhamVanU_JavaFresherAverage.docx": {"expected_pass": false, "relevance": 1, "note": "Chỉ làm Java Swing desktop, chưa có Spring Boot / REST API"},
+      "CV_20_HoangThiV_FreshGraduateTopStudent.docx": {"expected_pass": true, "relevance": 3, "note": "Thủ khoa CNTT, Java Spring Boot, MySQL, Redis, Docker"},
+      "CV_03_LeVanC_KeywordStuffed.docx": {"expected_pass": false, "relevance": 0, "note": "Nhồi từ khóa hàng loạt nhưng dự án chỉ làm HTML/CSS CLB"},
+      "CV_16_NguyenVanR_KeywordStuffed_Node.docx": {"expected_pass": false, "relevance": 0, "note": "Nhồi từ khóa nhiều công nghệ nhưng dự án chỉ làm blog HTML tĩnh"},
+      "CV_05_HoangVanE_BasicIntern.docx": {"expected_pass": false, "relevance": 0, "note": "Chỉ hỗ trợ cài Windows, Word/Excel, không phải dev"},
+      "CV_13_LamThiN_FrontendSeekingBackend.docx": {"expected_pass": false, "relevance": 0, "note": "Frontend React/CSS chuyển hướng, chưa có Java/Spring"},
+      "CV_39_PhamNgocThao_CareerChangerEconomics.docx": {"expected_pass": false, "relevance": 0, "note": "Ngành Kinh tế chuyển sang web cơ bản, không có Java"}
+    }
+  },
+  "nodejs_python_backend": {
+    "job_title": "Node.js & Python Backend Intern (API & Database)",
+    "required_skills": ["nodejs", "python", "mysql", "git"],
+    "preferred_skills": ["fastapi", "express_js", "mongodb", "docker"],
+    "jd_requirements": [
+      "Phát triển các dịch vụ RESTful API backend phục vụ ứng dụng web đa nền tảng bằng Node.js (Express) hoặc Python (FastAPI).",
+      "Thiết kế cơ sở dữ liệu MySQL và viết các câu lệnh truy vấn SQL quan hệ.",
+      "Quản lý mã nguồn với Git, viết tài liệu API và triển khai kiểm thử tự động."
+    ],
+    "labels": {
+      "CV_04_PhamThiD_PythonFresher.docx": {"expected_pass": true, "relevance": 3, "note": "Python FastAPI, MySQL, Docker, Git thực chiến"},
+      "CV_02_TranThiB_NodejsIntern.docx": {"expected_pass": true, "relevance": 2, "note": "Node.js, Express, MySQL, MongoDB, Git"},
+      "CV_08_VuVanH_NodejsTypeScriptFresher.docx": {"expected_pass": true, "relevance": 3, "note": "Node.js, NestJS, TypeScript, MySQL, Docker, Git"},
+      "CV_09_NgoThiI_PythonDataBackend.docx": {"expected_pass": true, "relevance": 2, "note": "Python Flask/FastAPI, MySQL, Git"},
+      "CV_17_TranVanS_FastAPIMicroservices.docx": {"expected_pass": true, "relevance": 3, "note": "Python FastAPI, MySQL, Redis, Docker, Git"},
+      "CV_26_DangThuHa_NestJSPrismaFresher.docx": {"expected_pass": true, "relevance": 2, "note": "Node.js, NestJS, TypeScript, Database, Git"},
+      "CV_35_CaoTuanKiet_PythonFastAPIAIIntegration.docx": {"expected_pass": true, "relevance": 3, "note": "Python FastAPI chuyên sâu"},
+      "CV_03_LeVanC_KeywordStuffed.docx": {"expected_pass": false, "relevance": 0, "note": "Nhồi từ khóa, dự án thực tế chỉ làm HTML/CSS"},
+      "CV_16_NguyenVanR_KeywordStuffed_Node.docx": {"expected_pass": false, "relevance": 0, "note": "Nhồi từ khóa Node.js/Python, dự án chỉ là blog HTML"},
+      "CV_05_HoangVanE_BasicIntern.docx": {"expected_pass": false, "relevance": 0, "note": "Hỗ trợ cài Windows/Office, không phù hợp"},
+      "CV_39_PhamNgocThao_CareerChangerEconomics.docx": {"expected_pass": false, "relevance": 0, "note": "Kinh tế Đối ngoại chuyển ngành, chỉ mới học cơ bản"}
+    }
+  }
+}
